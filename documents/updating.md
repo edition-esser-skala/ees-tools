@@ -7,6 +7,7 @@
   - `'single-digit` → `'single-number`
   - `\medium` → `\normal-weight`
   - check separate beam subdivision functions (replace `baseMoment` by new properties)
+- remove `\hA` and check accidentals, since the accidental style has changed
 - use the following new macros, remove any separate definitions:
   - `\brkBeam`
   - `\fermataFine`
